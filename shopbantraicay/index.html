@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP TRÁI CÂY SẠCH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SHOP <span>TRÁI CÂY SẠCH</span></div>
+        
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Bạn tìm trái cây gì hôm nay?..." onkeyup="searchProduct()">
+        </div>
+
+        <a href="cart.html" class="cart-btn">
+            🛒 Giỏ Hàng <span class="cart-count" id="cart-count">0</span>
+        </a>
+
+        <div class="header-auth">
+            <div id="auth-buttons">
+                <button onclick="openLoginOverlay()" class="btn-auth-outline">Đăng nhập</button>
+                <button onclick="openRegisterOverlay()" class="btn-auth-fill">Đăng ký</button>
+            </div>
+            <div id="user-info" style="display: none;">
+                <span id="user-display-name"></span>
+                <button onclick="logout()" class="btn-logout">Đăng xuất</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>TRÁI CÂY TƯƠI MỖI NGÀY</h1>
+        <p>Cam kết chất lượng - Giao hàng siêu tốc</p>
+    </div>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProduct('all')">Tất cả</button>
+        <button class="filter-btn" onclick="filterProduct('Trái Cây Nội Địa')">Nội địa</button>
+        <button class="filter-btn" onclick="filterProduct('Trái Cây Nhập Khẩu')">Nhập khẩu</button>
+        <button class="filter-btn" onclick="filterProduct('Trái Cây Sấy')">Đồ sấy</button>
+    </div>
+
+    <div class="container">
+        <div class="product-grid" id="product-list"></div>
+    </div>
+<!--gt thành viên-->
+    <section class="team-section" id="thanh-vien" style="padding: 50px 0; background: #f9f9f9;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 30px; color: #2e7d32;">THÀNH VIÊN SHOP</h2>
+            <div class="team-grid" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+                <div class="team-card" style="text-align: center;">
+                    <img src="./THANHVIEN/image.png" alt="Nhung" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #4CAF50;">
+                    <h3 style="margin-top: 15px;">Nguyễn Thị Hồng Nhung</h3>
+                    <p>MSSV: 24N01202</p>
+                    <p>Chủ Shop</p>
+                </div>
+                <div class="team-card" style="text-align: center;">
+                    <img src="./THANHVIEN/DIN.jpg" alt="Duyên" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #4CAF50;">
+                    <h3 style="margin-top: 15px;">Hoàng Thùy Duyên</h3>
+                    <p>MSSV: 24N01206</p>
+                    <p>Nhân Viên Tư Vấn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- chân trang-->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2 class="logo-footer">SHOP <span>TRÁI CÂY SẠCH</span></h2>
+                <p>Cửa hàng trái cây tươi với hơn 8 năm kinh nghiệm trong ngành. Chúng tôi cam kết mang đến những sản phẩm chất lượng nhất.</p>
+                <div class="social-icons">
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" width="25"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="25"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="30"></a>
+                </div>
+                <!--địa chỉ trường-->
+                <div class="footer-map-container" style="margin-top: 15px;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.812586473916!2d106.76963640000001!3d10.977514399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174da34c7159483%3A0xeb496501042687fe!2zVHLGsOG7nW5nIFRydW5nIEPhuqVwIEPDtG5nIE5naGnhu4dwIELDrG5oIETGsMahbmc!5e0!3m2!1svi!2s!4v1769521793532!5m2!1svi!2s" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Liên Hệ</h3>
+                <ul>
+                    <li>📍 Thành Phố Tân Uyên, Bình Dương</li>
+                    <li>📞 (028) 1234 5678</li>
+                    <li>✉️ contact@SHOPTRAICAYSACH.com</li>
+                    <li>⏰ Mở cửa: 8:00 - 21:00 (T2 - CN)</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Danh Mục</h3>
+                <ul>
+                    <li><a href="#" onclick="filterProduct('Trái Cây Nội Địa')">Trái Cây Nội Địa</a></li>
+                    <li><a href="#" onclick="filterProduct('Trái Cây Nhập Khẩu')">Trái Cây Nhập Khẩu</a></li>
+                    <li><a href="#" onclick="filterProduct('Trái Cây Sấy')">Trái Cây Sấy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 SHOP TRÁI CÂY SẠCH. Tất cả các quyền được bảo lưu.</p>
+        </div>
+    </footer>
+<!--để khi đăng nhập hiện thông báo-->
+    <div id="login-overlay" class="login-overlay" style="display: none;">
+        <div class="auth-form">
+            <span class="close-x" onclick="closeLoginOverlay()">×</span>
+            <h2 class="brand-title">SHOP <span>TRÁI CÂY SẠCH</span></h2>
+            <p class="auth-subtitle">Vui lòng đăng nhập để bắt đầu mua sắm</p>
+            <input type="text" id="user-input" placeholder="Tên đăng nhập / Số điện thoại">
+            <input type="password" id="pass-input" placeholder="Mật khẩu">
+            <button class="btn-submit-green" onclick="checkLoginNow()">ĐĂNG NHẬP</button>
+            <p class="auth-footer"><a href="#" onclick="openRegisterOverlay(); closeLoginOverlay();">Đăng ký tài khoản mới</a></p>
+        </div>
+    </div>
+
+    <div id="register-overlay" class="login-overlay" style="display: none;">
+        <div class="auth-form">
+            <span class="close-x" onclick="closeRegisterOverlay()">×</span>
+            <h2 class="brand-title">ĐĂNG KÝ</h2>
+            <input type="text" id="reg-user" placeholder="Tên tài khoản mới">
+            <input type="password" id="reg-pass" placeholder="Mật khẩu">
+            <input type="password" id="reg-pass-confirm" placeholder="Xác nhận mật khẩu">
+            <button class="btn-submit-green" onclick="handleRegisterSubmit()">ĐĂNG KÝ NGAY</button>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

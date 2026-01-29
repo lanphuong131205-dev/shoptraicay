@@ -1,0 +1,47 @@
+const products = [
+    // --- TRÁI CÂY NỘI ĐỊA ---
+    { id: 1, group: "Trái Cây Nội Địa", name: "Cam Ngọt", price: 30000, img: "traicay/cam.jpg" },
+    { id: 2, group: "Trái Cây Nội Địa", name: "Chanh Dây", price: 25000, img: "traicay/chanhday.jpg" },
+    { id: 3, group: "Trái Cây Nội Địa", name: "Khế Ngọt", price: 20000, img: "traicay/khe.jpg" },
+    { id: 4, group: "Trái Cây Nội Địa", name: "Mận An Phước", price: 35000, img: "traicay/mận.jpg" },
+    { id: 5, group: "Trái Cây Nội Địa", name: "Ổi Hồng", price: 15000, img: "traicay/oihong.jpg" },
+    { id: 6, group: "Trái Cây Nội Địa", name: "Xoài Cát", price: 60000, img: "traicay/xoai.jpg" },
+    { id: 6, group: "Trái Cây Nội Địa", name: "Đu Đủ", price: 50000, img: "traicay/dudu.jpg" },
+    { id: 7, group: "Trái Cây Nội Địa", name: "Bơ Dẻo", price: 70000, img: "traicay/bơ.jpg" },
+    { id: 8, group: "Trái Cây Nội Địa", name: "Bưởi Ruột Hồng", price: 40000, img: "traicay/bưởi.png" },
+    { id: 9, group: "Trái Cây Nội Địa", name: "Vú Sữa", price: 60000, img: "traicay/vusua.png" },
+    { id: 10, group: "Trái Cây Nội Địa", name: "Cam Sành", price: 15000, img: "traicay/camsanh.jpeg" },
+    { id: 11, group: "Trái Cây Nội Địa", name: "Chôm Chôm Thái", price: 40000, img: "traicay/chomchomthai.jpg" },
+    { id: 12, group: "Trái Cây Nội Địa", name: "Hồng Xiêm (sapuche)", price: 70000, img: "traicay/hongxiem.png" },
+    { id: 13, group: "Trái Cây Nội Địa", name: "Nhãn Thái", price: 40000, img: "traicay/nhanthai.jpg" },
+    { id: 14, group: "Trái Cây Nội Địa", name: "Sầu Riêng Ri 6", price: 110000, img: "traicay/ri6.webp" },
+
+    // --- TRÁI CÂY NHẬP KHẨU ---
+    { id: 7, group: "Trái Cây Nhập Khẩu", name: "Cherry Đỏ", price: 450000, img: "traicaynhapkhau/chery.png" },
+    { id: 8, group: "Trái Cây Nhập Khẩu", name: "Dâu Tây", price: 250000, img: "traicaynhapkhau/dau.png" },
+    { id: 9, group: "Trái Cây Nhập Khẩu", name: "Kiwi Xanh", price: 120000, img: "traicaynhapkhau/kiwi.jpg" },
+    { id: 10, group: "Trái Cây Nhập Khẩu", name: "Lê Hàn Quốc", price: 90000, img: "traicaynhapkhau/lenhapkau.png" },
+    { id: 11, group: "Trái Cây Nhập Khẩu", name: "Nho Mẫu Đơn", price: 350000, img: "traicaynhapkhau/nhomaudon.png" },
+    { id: 12, group: "Trái Cây Nhập Khẩu", name: "Việt Quất", price: 180000, img: "traicaynhapkhau/vietquoc.png" },
+    { id: 13, group: "Trái Cây Nhập Khẩu", name: "Dưa Lưới Đài Loan", price: 190000, img: "traicaynhapkhau/dua.jpg" },
+    { id: 14, group: "Trái Cây Nhập Khẩu", name: "Lựu Đỏ", price: 125000, img: "traicaynhapkhau/luu.jpg" },
+    { id: 15, group: "Trái Cây Nhập Khẩu", name: "Na Dai Đài Loan", price: 140000, img: "traicaynhapkhau/na.webp" },
+    { id: 16, group: "Trái Cây Nhập Khẩu", name: "Nhót Tây", price: 80000, img: "traicaynhapkhau/nhot.jpg" },
+    { id: 16, group: "Trái Cây Nhập Khẩu", name: "Giỏ Trái Cây (1)", price: 300000, img: "traicaynhapkhau/gionho1.jpg" },
+    { id: 16, group: "Trái Cây Nhập Khẩu", name: "Giỏ Trái Cây (2)", price: 320000, img: "traicaynhapkhau/gionho2.jpg" },
+    { id: 16, group: "Trái Cây Nhập Khẩu", name: "Hộp Trái Cây 2 Ngăn", price: 200000, img: "traicaynhapkhau/hop2ngan.jpg" },
+    { id: 16, group: "Trái Cây Nhập Khẩu", name: "Hộp Trái Cây (1)", price: 245000, img: "traicaynhapkhau/hop3.jpg" },
+    { id: 16, group: "Trái Cây Nhập Khẩu", name: "Hộp Trái Cây (2)", price: 235000, img: "traicaynhapkhau/hopsang.jpg" },
+
+    // --- TRÁI CÂY SẤY ---
+    { id: 13, group: "Trái Cây Sấy", name: "Chuối Sấy", price: 40000, img: "traicaysay/chuoisay.jpg" },
+    { id: 14, group: "Trái Cây Sấy", name: "Dâu Sấy", price: 80000, img: "traicaysay/dấuy.webp" }, 
+    { id: 15, group: "Trái Cây Sấy", name: "Kiwi Sấy", price: 70000, img: "traicaysay/kiwisay.webp" },
+    { id: 16, group: "Trái Cây Sấy", name: "Mít Sấy", price: 50000, img: "traicaysay/mitsay.webp" },
+    { id: 17, group: "Trái Cây Sấy", name: "Táo Sấy", price: 65000, img: "traicaysay/taosay.jpg" },
+    { id: 18, group: "Trái Cây Sấy", name: "Thơm Sấy", price: 50000, img: "traicaysay/thom.jpg" },
+    { id: 19, group: "Trái Cây Sấy", name: "Đu Đủ Sấy", price: 55000, img: "traicaysay/dudusay.jpg" },
+    { id: 20, group: "Trái Cây Sấy", name: "Cóc Sấy", price: 45000, img: "traicaysay/cocsay.jpg" },
+    { id: 21, group: "Trái Cây Sấy", name: "Mơ Sấy", price: 100000, img: "traicaysay/mơsay.webp" },
+    { id: 22, group: "Trái Cây Sấy", name: "Xoài Sấy Dẻo", price: 55000, img: "traicaysay/xoaisaydeo.webp" }
+];
